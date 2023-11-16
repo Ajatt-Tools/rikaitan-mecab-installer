@@ -77,11 +77,11 @@ PLATFORM_DATA = {
     'windows': {
         'platform_aliases': ['win32', 'cygwin'],
         'manifest_install_data': {
-            # 'firefox': {
-            #     'methods': ['file', 'registry'],
-            #     'path': DIR,
-            #     'registry_path': 'SOFTWARE\\Mozilla\\NativeMessagingHosts\\{}'.format(NAME),
-            # },
+            'firefox': {
+                'methods': ['file', 'registry'],
+                'path': DIR,
+                'registry_path': 'SOFTWARE\\Mozilla\\NativeMessagingHosts\\{}'.format(NAME),
+            },
             'chrome': {
                 'methods': ['file', 'registry'],
                 'path': DIR,
