@@ -1,6 +1,6 @@
 # Rikaitan MeCab Installer
 
-Installs the files required to run [MeCab](https://taku910.github.io/mecab/#download) in [Rikaitan](https://github.com/Ajatt-Tools/rikaitan/).
+Installs the files required to run [MeCab](https://taku910.github.io/) in [Rikaitan](https://github.com/Ajatt-Tools/rikaitan/).
 Python and MeCab have to be installed separately.
 
 ## Installation
