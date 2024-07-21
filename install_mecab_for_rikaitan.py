@@ -53,7 +53,7 @@ BROWSER_DATA = {
     },
     'edge': {
         'extension_id_key': 'allowed_origins',
-        'extension_ids': ['extension://pnjdahdadbkhcfamabafkjbjblbgkodk/', 'extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
+        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/', 'chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
     },
 }
 
