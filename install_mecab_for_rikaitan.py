@@ -45,15 +45,15 @@ BROWSER_DATA = {
     },
     'chrome': {
         'extension_id_key': 'allowed_origins',
-        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
+        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/', 'chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
     },
     'chromium': {
         'extension_id_key': 'allowed_origins',
-        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
+        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/', 'chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
     },
     'edge': {
         'extension_id_key': 'allowed_origins',
-        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
+        'extension_ids': ['chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/', 'chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/'],
     },
 }
 
